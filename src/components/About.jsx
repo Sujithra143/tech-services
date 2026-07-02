@@ -32,13 +32,15 @@ function AboutUs() {
     const [visible, setVisible] = useState(false);
     useEffect(() => {
         const observer = new IntersectionObserver(
-            (entries) => {
-                if (entries[0].isIntersecting) {
+            ([entry]) => {
+                if (entry.isIntersecting) {
                     setVisible(true);
                 }
             },
             {
-                threshold: 0.4
+                root: null,
+                rootMargin: "0px 0px -100px 0px",
+                threshold: 0
             }
         );
         if (aboutRef.current) {
