@@ -1,0 +1,254 @@
+/* NAVBAR */
+.navbar {
+    height: 90px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo-box {
+    display: flex;
+    margin-left: -30px;
+    align-items: center;
+}
+
+.logo {
+    width: 170px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* MENU */
+.nav-menu {
+    display: flex;
+    gap: 45px;
+    list-style: none;
+    align-items: center;
+    margin: auto;
+}
+
+.nav-menu li {
+    font-size: 18px;
+    cursor: pointer;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: #111;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #111;
+}
+
+/* Hover */
+.nav-menu li:hover {
+    color: #0057FF;
+}
+
+.nav-menu li::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: #0057FF;
+    transition: .3s;
+}
+
+.nav-menu li:hover::after {
+    width: 100%;
+}
+
+/* Selected menu */
+.nav-menu .active::after {
+    width: 100%;
+    background: #0057FF;
+}
+
+.nav-menu .active {
+    color: #0057FF;
+}
+
+/* RIGHT SECTION */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 17px;
+}
+
+.location,
+.search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.search:hover,
+.location:hover {
+    color: #0057FF;
+}
+
+
+@media(max-width:768px) {
+    .mega-menu {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        z-index: 3000;
+    }
+}
+
+.mega-menu h2 {
+    font-size: 25px;
+    font-weight: 600;
+    color: #111827;
+    margin: 35px;
+    margin-top: 10px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: -30px;
+}
+
+.service-item {
+    text-decoration: none;
+    color: #111;
+    padding: 25px;
+    margin: 10px;
+    transition: .3s;
+    border-radius: 10px;
+}
+
+.service-item h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.service-item p {
+    color: #555;
+    font-size: 16px;
+}
+
+.service-item:hover {
+    background: #EAF2FF;
+    transform: translateY(-5px);
+}
+
+.service-item:hover h3 {
+    color: #0057FF;
+}
+
+/* Mobile */
+@media(max-width:768px) {
+    .navbar {
+        height: 75px;
+        padding: 0 20px;
+    }
+
+    .logo-box {
+        margin-left: 0;
+    }
+
+    .logo {
+        width: 120px;
+    }
+
+    /* Hide desktop menu */
+    .nav-menu {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        gap: 0;
+        margin: 0;
+        padding: 20px 0;
+        display: none;
+    }
+
+    /* When menu is open */
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+        height: auto;
+        padding: 15px 25px;
+        font-size: 17px;
+    }
+
+    .nav-menu li::after {
+        display: none;
+    }
+
+    .nav-menu li:hover {
+        background: #EAF2FF;
+    }
+
+    /* Right side */
+    .nav-right {
+        display: none;
+    }
+
+    .mega-menu {
+        position: relative;
+        top: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .mega-menu h2 {
+        font-size: 22px;
+        margin: 10px 0 20px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 0;
+    }
+
+    .service-item {
+        padding: 20px;
+        margin: 5px 0;
+    }
+
+    .service-item h3 {
+        font-size: 19px;
+    }
+
+    .service-item p {
+        font-size: 14px;
+    }
+}
+
+/* Desktop */
+.hamburger {
+    display: none !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block !important;
+    }
+}

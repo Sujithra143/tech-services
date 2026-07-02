@@ -1,0 +1,168 @@
+.about-section {
+    padding: 70px 80px;
+}
+
+.about-container {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* LEFT SIDE */
+.about-left {
+    width: 50%;
+}
+
+.about-content {
+    width: 50%;
+}
+
+.about-content {
+    padding-top: 0px;
+}
+
+.about-image-box {
+    width: 100%;
+    position: relative;
+}
+
+.about-image-box img {
+    width: 100%;
+    height: 390px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* FLOATING CARDS */
+.floating-card {
+    position: absolute;
+    background: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .15);
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.card1 {
+    top: 40px;
+    left: -30px;
+}
+
+.card2 {
+    top: 180px;
+    right: -30px;
+}
+
+.card3 {
+    bottom: 40px;
+    left: 20px;
+}
+
+/* NUMBERS */
+
+.stat-card {
+    margin-top: -35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow:
+        0 10px 25px rgba(234, 225, 225, 0.8);
+    transition: 0.5s;
+}
+
+.stat-card h3 {
+    font-size: 36px;
+    color: #0057ff;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.about-btn {
+    font-size: 20px;
+}
+
+/* RIGHT SIDE */
+.about-content {
+    width: 70%;
+}
+
+.about-tag {
+    color: #0057ff;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    font-size: 55px;
+    line-height: 1.15;
+    color: #111827;
+    margin: 20px 0;
+}
+
+.about-content h2 span {
+    display: block;
+    color: #0057ff;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #64748b;
+}
+
+@media(max-width:900px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-left,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-content h2 {
+        font-size: 40px;
+    }
+
+    .about-stats {
+        flex-wrap: wrap;
+    }
+}
+
+.floating-card {
+    position: absolute;
+    background: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+    animation: float 4s ease-in-out infinite;
+}
+
+.card1 {
+    top: 30px;
+    left: -40px;
+    border-left: 4px solid #0057ff;
+}
+
+.card2 {
+    right: -40px;
+    top: 45%;
+    border-left: 4px solid #0057ff;
+}
+
+.card3 {
+    bottom: 80px;
+    left: 20px;
+    border-left: 4px solid #0057ff;
+}

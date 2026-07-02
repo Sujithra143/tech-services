@@ -1,0 +1,35 @@
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 25px 80px;
+    font-size: 16px;
+    border-top: 1px solid #ddd;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:600px) {
+    .breadcrumb {
+        padding: 18px 20px;
+        gap: 8px;
+        font-size: 14px;
+    }
+
+    .breadcrumb a {
+        font-size: 14px;
+    }
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #111827;
+    font-weight: 600;
+}
+
+.breadcrumb a:hover {
+    color: #0057ff;
+}
+
+.breadcrumb span {
+    color: #64748b;
+}
